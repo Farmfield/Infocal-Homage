@@ -1,0 +1,9 @@
+{
+  "configVersion": "v3",
+  "app": {"appId": 1000000, "appName": "Infocal Homage", "appType": "watchface", "version": {"code": 24, "name": "1.0.10"}, "icon": "icon.png", "cover": ["preview.png"], "vender": "Farmfield", "description": "Personal topographic information watch face"},
+  "runtime": {"apiVersion": {"minVersion": "1.0.0", "target": "1.0.0", "compatible": "1.0.0"}},
+  "permissions": [],
+  "targets": {"active-max": {"designWidth": 480, "module": {"watchface": {"path": "watchface/index", "main": 1, "editable": 0}}, "platforms": [{"name": "Active Max", "deviceSource": 10813697}, {"name": "Active Max", "deviceSource": 10813699}]}},
+  "i18n": {"en-US": {"appName": "Infocal Homage"}},
+  "defaultLanguage": "en-US"
+}
